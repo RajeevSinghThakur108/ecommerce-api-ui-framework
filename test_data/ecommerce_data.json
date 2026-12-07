@@ -1,0 +1,22 @@
+{
+  "invalid_user": {
+    "email": "wrong_user@example.com",
+    "password": "wrongpassword"
+  },
+  
+  "search": {
+    "keyword": "Top",
+    "expected_product": "Blue Top"
+  },
+
+  "checkout": {
+    "comment": "Deliver fast",
+    "payment": {
+      "name_on_card": "Test User",
+      "card_number": "4111111111111111",
+      "cvc": "123",
+      "exp_month": "12",
+      "exp_year": "2028"
+    }
+  }
+}
